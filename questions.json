@@ -1,0 +1,26 @@
+{
+  "hr": [
+    "Tell me about yourself.",
+    "Why should we hire you?",
+    "What are your strengths and weaknesses?",
+    "Describe a challenge you faced and how you handled it.",
+    "Where do you see yourself in three years?"
+  ],
+  "technical": {
+    "Python Developer": [
+      "What is the difference between a list and a tuple?",
+      "Explain Python decorators.",
+      "What is exception handling?"
+    ],
+    "Data Analyst": [
+      "What is the difference between WHERE and HAVING in SQL?",
+      "How would you handle missing values?",
+      "Explain the difference between INNER JOIN and LEFT JOIN."
+    ],
+    "SQL Developer": [
+      "Explain database normalization.",
+      "What is an index?",
+      "What is the difference between DELETE, TRUNCATE, and DROP?"
+    ]
+  }
+}
